@@ -5,10 +5,10 @@ Below is the basic architecture and definition for the different modules.
 We will be using Traefik as the proxy server for all incoming requests, and forwarding specific requests to respective modules.
  
 Few things to keep in mind:
-- Database should never be exposed to the outside world.
+- Databases should never be exposed to the outside world.
 - All incoming requests should be going through Traefik, services shouldn't be accessible publicly.
 - Implement logging
-- No RAW Sql in codebase
+- No RAW SQL in codebase
 - Maintain code hygiene, readability
 - Follow [DRY](https://www.baeldung.com/cs/dry-software-design-principle) principle strictly
 
@@ -75,7 +75,7 @@ Components:
 
 ---------------------
 
-**Hostpital (Admin)**
+**Hospital (Admin)**
 
 Scope: `Frontend (Desktop)`
 
