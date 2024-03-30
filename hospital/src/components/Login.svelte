@@ -7,7 +7,7 @@
 
 <div class="container m-auto flex h-screen w-2/3 items-center">
     <div class="w-1/2 px-4">
-            <img class="w=full" src="logo.png" alt="MEDI CARE logo"/>
+            <img class="w=full" src="logocopy.png" alt="MEDI CARE logo"/>
     </div>
     
         <div class="w-1/2 px-4">
@@ -31,7 +31,7 @@
             </div>
             <Button class="w-full">Login</Button>
             
-            <p class="mt-4">No account yet? <a href="/register" class= "text-primary-400">Sign up</a>
+            <p class="mt-4">No account yet? <a href="/register" class= "font-semibold-text-primary-400">Sign up</a>
             </p>
 
         
